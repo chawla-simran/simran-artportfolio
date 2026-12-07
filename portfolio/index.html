@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simran Chawla</title>
+  <meta name="description" content="Portfolio of Simran Chawla: films, scripts, photography and more.">
+  <meta name="theme-color" content="#0c1629">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bars" aria-hidden="true"><span></span><span></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" id="brand"></a>
+    <nav aria-label="Main" id="nav"></nav>
+  </header>
+
+  <main id="main">
+    <section id="view-home" class="view" hidden></section>
+    <section id="view-films" class="view" hidden></section>
+    <section id="view-scripts" class="view" hidden></section>
+    <section id="view-photography" class="view" hidden></section>
+    <section id="view-gallery" class="view" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <a id="footer-email" href="#"></a>
+    <span id="footer-copy"></span>
+  </footer>
+
+  <dialog id="modal" aria-label="Viewer">
+    <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+    <div id="modal-body"></div>
+  </dialog>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
