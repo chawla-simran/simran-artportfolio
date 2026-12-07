@@ -19,19 +19,19 @@ const SITE = {
         title: "One Last Question",
         url: "https://youtu.be/l_yx-tgjTRM",
         role: "Director, Writer",
-        description: "",
+        description: "Evelyn Lee is a girl with a troubled past. When an opportunity for an job interview comes up she takes it with no hesitation. Yet when the questions become weirder and weirder and the interviewer starts to bring up her past, she wonders what sort of interview she signed herself up for.",
       },
       {
         title: "To the Next Artist",
         url: "https://youtu.be/r2Oi3gdyqpc",
         role: "Lead Actor, Cinematographer",
-        description: "",
+        description: "After receiving a mysterious letter in the mail, a young girl searches for a missing work of art.",
       },
       {
         title: "Alone",
         url: "https://youtu.be/7Aknx5JLrlw",
         role: "Lead Actor",
-        description: "",
+        description: "Film Trailer",
       },
     ],
     personal: [
