@@ -49,7 +49,7 @@ const SITE = {
   //   pdf: "assets/scripts/script-title.pdf",
   // },
   scripts: [
-     { title: "One Last Question", description: "description", pdf: "assets/scripts/simranchawla_onelastquestionscript.pdf" },
+     { title: "One Last Question", description: "description", pdf: "assets/scripts/simranchawla_onelastquestion_script.pdf" },
      { title: "Dhurva Tara", description: "description", pdf: "assets/scripts/simranchawla_dhruvatarascript.pdf" }
   ],
 
