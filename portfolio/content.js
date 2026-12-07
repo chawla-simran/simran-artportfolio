@@ -48,7 +48,10 @@ const SITE = {
   //   thumbnail: "assets/scripts/script-title.jpg",
   //   pdf: "assets/scripts/script-title.pdf",
   // },
-  scripts: [],
+  scripts: [
+     { title: "One Last Question", description: "description", pdf: "assets/scripts/simranchawla_onelastquestionscript.pdf" },
+     { title: "Dhurva Tara", description: "description", pdf: "assets/scripts/simranchawla_dhruvatarascript.pdf" }
+  ],
 
   // Put images in assets/photography/ then add one line per image:
   // { src: "assets/photography/street-01.jpg", alt: "Short description" },
