@@ -4,7 +4,7 @@ Plain HTML, CSS and JavaScript. No build step, no installs.
 
 ## Files
 
-- `content.js`: **the only file you edit** to add films, scripts, photos, your about text and email
+- `content.js`: **the only file you edit** to add films, scripts, photos, your about text, and email
 - `index.html`, `style.css`, `main.js`: the site itself
 - `assets/scripts/`, `assets/photography/`, `assets/gallery/`: put your PDFs and images here
 
