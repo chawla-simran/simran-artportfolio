@@ -133,9 +133,7 @@
     return [h, list];
   }
 
-  function renderPhotos(title, items) {
-    var h = el("h1", { text: title });
-    if (!items.length) return [h, el("p", { class: "empty", text: title + " is coming soon." })];
+  function photoGrid(items) {
     var wrap = el("div", { class: "photos" });
     items.forEach(function (p) {
       var img = el("img", { src: p.src, alt: p.alt || "", loading: "lazy" });
@@ -143,7 +141,20 @@
       b.addEventListener("click", function () { showImage(p.src, p.alt); });
       wrap.appendChild(b);
     });
-    return [h, wrap];
+    return wrap;
+  }
+
+  // Accepts a flat list of photos, or a list of groups: { title, photos: [...] }
+  function renderPhotos(title, items) {
+    var h = el("h1", { text: title });
+    if (!items.length) return [h, el("p", { class: "empty", text: title + " is coming soon." })];
+    if (!items[0].photos) return [h, photoGrid(items)];
+    var out = [h];
+    items.forEach(function (g) {
+      if (!g.photos || !g.photos.length) return;
+      out.push(el("div", { class: "photo-group" }, [el("h2", { text: g.title }), photoGrid(g.photos)]));
+    });
+    return out;
   }
 
   var RENDER = {
