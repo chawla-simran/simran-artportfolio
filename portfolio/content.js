@@ -6,12 +6,10 @@
 
 const SITE = {
   name: "Simran Chawla",
-  email: "email@gmail.com",
+  email: "4simranc@gmail.com",
 
   // Leave empty ("") to hide. Write a few sentences when you're ready.
-  about: "",
-  // Put a file in assets/ (e.g. "assets/me.jpg") to show a photo. Empty hides it.
-  aboutPhoto: "",
+  about: "Hi! I'm Simran, a student filmmaker, photographer, and storyteller based in California. I've always been drawn to the ways people express themselves and the stories that can be told through different forms of art. Whether I'm behind a camera, developing a film idea, or capturing a moment through photography, I enjoy finding ways to turn everyday experiences into something meaningful. I'm especially interested in how visual storytelling can capture emotions, preserve memories, and offer different perspectives. This portfolio is a collection of my creative work, experiments, and ideas. I hope you enjoy exploring it!",
 
   films: {
     sfa: [
