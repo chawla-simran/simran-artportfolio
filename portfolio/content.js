@@ -8,9 +8,14 @@ const SITE = {
   name: "Simran Chawla",
   email: "4simranc@gmail.com",
 
-  // Leave empty ("") to hide. Write a few sentences when you're ready.
   about: "Hi! I'm Simran, a student filmmaker, photographer, and storyteller based in California. I've always been drawn to the ways people express themselves and the stories that can be told through different forms of art. Whether I'm behind a camera, developing a film idea, or capturing a moment through photography, I enjoy finding ways to turn everyday experiences into something meaningful. I'm especially interested in how visual storytelling can capture emotions, preserve memories, and offer different perspectives. This portfolio is a collection of my creative work, experiments, and ideas. I hope you enjoy exploring it!",
 
+  // {
+  //   title: "Film title",
+  //   url: "youtube link",
+  //   role: "role",
+  //   description: "description",
+  // },
   films: {
     sfa: [
       {
@@ -39,7 +44,6 @@ const SITE = {
     ],
   },
 
-  // Add a PDF to assets/scripts/ and a thumbnail image next to it, then:
   // {
   //   title: "Script title",
   //   description: "One or two sentences about it.",
@@ -47,13 +51,25 @@ const SITE = {
   //   pdf: "assets/scripts/script-title.pdf",
   // },
   scripts: [
-     { title: "One Last Question", description: "description", pdf: "assets/scripts/simranchawla_onelastquestion_script.pdf" },
-     { title: "Dhurva Tara", description: "description", pdf: "assets/scripts/simranchawla_dhruvatarascript.pdf" }
+     {
+        title: "One Last Question",
+        description: "description",
+        pdf: "assets/scripts/simranchawla_onelastquestion_script.pdf"
+     },
+     {
+        title: "Dhurva Tara",
+        description: "description",
+        pdf: "assets/scripts/simranchawla_dhruvatarascript.pdf"
+     }
   ],
 
- // Photography is grouped under headings. To add a photo: put the image in
-  // assets/photography/ and add one line to the right group. To add, rename or
-  // reorder a heading, edit the "title" lines. Groups show in the order listed.
+  // {
+  //   title: "header",
+  //   photos: [
+  //      { src: "assests/photography/photoname.jpg", alt: "description" },
+  //      repeat as necessary
+  //   ],
+  // },
   photography: [
     {
       title: "Architecture",
