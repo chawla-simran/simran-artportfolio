@@ -53,12 +53,12 @@ const SITE = {
   scripts: [
      {
         title: "One Last Question",
-        description: "description",
+        description: "I wrote the script for a Student Filmmakers Association short film: One Last Question.",
         pdf: "assets/scripts/simranchawla_onelastquestion_script.pdf"
      },
      {
         title: "Dhurva Tara",
-        description: "description",
+        description: "Dhruva Tara is a short stage play based on the Hindu story of Prince Dhruva and his journey to becoming the North Star. I adapted the traditional story into a script for a fifth-grade performance at Chinmaya Mission, incorporating dialogue, narration, and characters to bring the story to life. The play explores themes of faith, determination, and devotion through Dhruva's journey.",
         pdf: "assets/scripts/simranchawla_dhruvatarascript.pdf"
      }
   ],
