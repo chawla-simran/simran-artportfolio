@@ -93,6 +93,40 @@
     return el("div", { class: "film-group" }, [el("h2", { text: title }), grid]);
   }
 
+  function blockHead(label, href, linkText) {
+    return el("div", { class: "block-head" }, [
+      el("h3", { text: label }),
+      el("a", { href: href, text: linkText + " \u2192" }),
+    ]);
+  }
+
+  function renderFeatured() {
+    var F = SITE.featured;
+    var kids = [el("h2", { text: "Featured Work" })];
+    var id = F.film && youtubeId(F.film.url);
+    if (id) {
+      var thumb = el("div", { class: "thumb" }, [thumbnail(id)]);
+      var btn = el("button", { class: "film", type: "button", "aria-label": "Play " + F.film.title }, [
+        thumb,
+        el("h3", { text: F.film.title }),
+      ]);
+      btn.addEventListener("click", function () { playVideo(id, F.film.title); });
+      kids.push(el("div", { class: "featured-block featured-film" }, [blockHead("Film", "#films", "All films"), btn]));
+    }
+    if (F.photos && F.photos.length) {
+      var grid = el("div", { class: "featured-photos" });
+      F.photos.forEach(function (p) {
+        var img = el("img", { src: p.src, alt: p.alt || "", loading: "lazy" });
+        if (p.position) img.style.objectPosition = p.position;
+        var b = el("button", { type: "button", "aria-label": "View larger: " + (p.alt || "photo") }, [img]);
+        b.addEventListener("click", function () { showImage(p.src, p.alt); });
+        grid.appendChild(b);
+      });
+      kids.push(el("div", { class: "featured-block" }, [blockHead("Photography", "#photography", "All photography"), grid]));
+    }
+    return el("section", { class: "featured" }, kids);
+  }
+
   function renderHome() {
     var hero = el("div", { class: "hero" }, [el("h1", { text: SITE.name })]);
     var parts = [hero];
@@ -106,6 +140,7 @@
       if (SITE.aboutPhoto) about.appendChild(el("img", { src: SITE.aboutPhoto, alt: SITE.name }));
       parts.push(about);
     }
+    if (SITE.featured) parts.push(renderFeatured());
     return parts;
   }
 
@@ -177,17 +212,19 @@
   var mail = document.getElementById("footer-email");
   mail.href = "mailto:" + SITE.email;
   mail.textContent = SITE.email;
-  document.getElementById("footer-copy").textContent =
-    "\u00A9 " + new Date().getFullYear() + " " + SITE.name;
 
   /* ---------- router (one tab visible at a time) ---------- */
   var rendered = {};
-  function route() {
+  var shownId = null;
+  function currentId() {
     var id = (location.hash || "#home").slice(1);
-    if (!RENDER[id]) id = "home";
+    return RENDER[id] ? id : "home";
+  }
+  function route() {
+    var id = currentId();
+    shownId = id;
     VIEWS.forEach(function (v) {
-      var section = document.getElementById("view-" + v.id);
-      section.hidden = v.id !== id;
+      document.getElementById("view-" + v.id).hidden = v.id !== id;
     });
     if (!rendered[id]) {
       var section = document.getElementById("view-" + id);
@@ -200,8 +237,38 @@
     });
     var label = VIEWS.filter(function (v) { return v.id === id; })[0].label;
     document.title = id === "home" ? SITE.name : label + " \u2013 " + SITE.name;
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   }
-  window.addEventListener("hashchange", route);
+
+  /* ---------- curtain: the opening swipe, replayed on every tab change ---------- */
+  var bars = Array.prototype.slice.call(document.querySelectorAll(".bars span"));
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var EASE = "cubic-bezier(.7, 0, .2, 1)";
+  var busy = false;
+
+  function sweep(from, to, duration, delay) {
+    return Promise.all(bars.map(function (b) {
+      var a = b.animate([{ height: from }, { height: to }], {
+        duration: duration, delay: delay || 0, easing: EASE, fill: "forwards",
+      });
+      return a.finished.then(function () { b.style.height = to; a.cancel(); });
+    }));
+  }
+
+  function go() {
+    if (reduceMotion.matches || !bars.length || !bars[0].animate) { route(); return; }
+    if (busy) return; // the swap below always reads the newest hash
+    busy = true;
+    bars.forEach(function (b) { b.style.animation = "none"; b.style.height = "0px"; });
+    sweep("0px", "50vh", 380)
+      .then(function () { route(); return sweep("50vh", "0px", 1000, 120); })
+      .catch(function () { route(); })
+      .then(function () {
+        busy = false;
+        if (currentId() !== shownId) go(); // clicked another tab mid-swipe
+      });
+  }
+
+  window.addEventListener("hashchange", go);
   route();
 })();
