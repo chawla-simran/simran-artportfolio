@@ -10,6 +10,16 @@ const SITE = {
 
   about: "Hi! I'm Simran, a student filmmaker, photographer, and storyteller based in California. I've always been drawn to the ways people express themselves and the stories that can be told through different forms of art. Whether I'm behind a camera, developing a film idea, or capturing a moment through photography, I enjoy finding ways to turn everyday experiences into something meaningful. I'm especially interested in how visual storytelling can capture emotions, preserve memories, and offer different perspectives. This portfolio is a collection of my creative work, experiments, and ideas. I hope you enjoy exploring it!",
 
+  featured: {
+    film: { title: "Video Introduction", url: "https://youtu.be/UBm_fAgxfGQ" },
+    photos: [
+      { src: "assets/photography/eiffel-street.jpg", alt: "The Eiffel Tower rising behind Parisian apartment buildings" },
+      { src: "assets/photography/backyard-sunburst.jpg", alt: "A sunburst behind a fence and oak trees", position: "65% 40%" },
+      { src: "assets/photography/lighthouse.jpg", alt: "A lighthouse on a cliff above a wide, dark sea" },
+      { src: "assets/photography/bag-detail.jpg", alt: "Colorful patterned fanny packs hanging on a rack" },
+    ],
+  },
+
   // {
   //   title: "Film title",
   //   url: "youtube link",
