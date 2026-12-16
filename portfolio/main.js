@@ -215,14 +215,12 @@
 
   /* ---------- router (one tab visible at a time) ---------- */
   var rendered = {};
-  var shownId = null;
   function currentId() {
     var id = (location.hash || "#home").slice(1);
     return RENDER[id] ? id : "home";
   }
   function route() {
     var id = currentId();
-    shownId = id;
     VIEWS.forEach(function (v) {
       document.getElementById("view-" + v.id).hidden = v.id !== id;
     });
@@ -240,35 +238,6 @@
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   }
 
-  /* ---------- curtain: the opening swipe, replayed on every tab change ---------- */
-  var bars = Array.prototype.slice.call(document.querySelectorAll(".bars span"));
-  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  var EASE = "cubic-bezier(.7, 0, .2, 1)";
-  var busy = false;
-
-  function sweep(from, to, duration, delay) {
-    return Promise.all(bars.map(function (b) {
-      var a = b.animate([{ height: from }, { height: to }], {
-        duration: duration, delay: delay || 0, easing: EASE, fill: "forwards",
-      });
-      return a.finished.then(function () { b.style.height = to; a.cancel(); });
-    }));
-  }
-
-  function go() {
-    if (reduceMotion.matches || !bars.length || !bars[0].animate) { route(); return; }
-    if (busy) return; // the swap below always reads the newest hash
-    busy = true;
-    bars.forEach(function (b) { b.style.animation = "none"; b.style.height = "0px"; });
-    sweep("0px", "50vh", 380)
-      .then(function () { route(); return sweep("50vh", "0px", 1000, 120); })
-      .catch(function () { route(); })
-      .then(function () {
-        busy = false;
-        if (currentId() !== shownId) go(); // clicked another tab mid-swipe
-      });
-  }
-
-  window.addEventListener("hashchange", go);
+  window.addEventListener("hashchange", route);
   route();
 })();
