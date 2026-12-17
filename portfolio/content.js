@@ -1,14 +1,8 @@
-/* ==========================================================
-   THIS IS THE ONLY FILE YOU NEED TO EDIT TO ADD YOUR WORK.
-   Copy a block, paste it below the last one, change the text.
-   Keep the commas and quotes exactly as they are.
-   ========================================================== */
-
 const SITE = {
   name: "Simran Chawla",
   email: "4simranc@gmail.com",
 
-  about: "Hi! I'm Simran, a student filmmaker, photographer, and storyteller based in California. I've always been drawn to the ways people express themselves and the stories that can be told through different forms of art. Whether I'm behind a camera, developing a film idea, or capturing a moment through photography, I enjoy finding ways to turn everyday experiences into something meaningful. I'm especially interested in how visual storytelling can capture emotions, preserve memories, and offer different perspectives. This portfolio is a collection of my creative work, experiments, and ideas. I hope you enjoy exploring it!",
+  about: "Hi! I'm Simran, a student filmmaker and photographer based in California. I've always been drawn to the ways people express themselves and the stories that can be told through different forms of art. Whether I'm behind a camera or developing a film idea, I enjoy finding ways to turn everyday experiences into something meaningful. I'm especially interested in how visual storytelling can capture emotions, preserve memories, and offer different perspectives. This portfolio is a collection of my creative work. I hope you enjoy exploring it!",
 
   featured: {
     film: { title: "Video Introduction", url: "https://youtu.be/UBm_fAgxfGQ" },
@@ -17,6 +11,11 @@ const SITE = {
       { src: "assets/photography/backyard-sunburst.jpg", alt: "A sunburst behind a fence and oak trees", position: "65% 40%" },
       { src: "assets/photography/lighthouse.jpg", alt: "A lighthouse on a cliff above a wide, dark sea" },
       { src: "assets/photography/bag-detail.jpg", alt: "Colorful patterned fanny packs hanging on a rack" },
+    ],
+    gallery: [
+      { src: "assets/gallery/sketch-03.jpg", alt: "A boy in a hooded jacket glancing over his shoulder while holding a guitar" },
+      { src: "assets/gallery/sketch-10.jpg", alt: "A boy with headphones around his neck and one hand at his collar" },
+      { src: "assets/gallery/sketch-22.jpg", alt: "A boy in a jacket covering his mouth with one hand, glancing sideways" },
     ],
   },
 
