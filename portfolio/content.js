@@ -133,7 +133,6 @@ const SITE = {
         { src: "assets/photography/wing-sunset.jpg", alt: "Sunset through a rain-spotted airplane window" },
         { src: "assets/photography/pool-dusk.jpg", alt: "A backyard pool reflecting a dramatic dusk sky" },
         { src: "assets/photography/street-sunset.jpg", alt: "Two tall conifers silhouetted against a sunset over a quiet street" },
-        { src: "assets/photography/industrial-flag.jpg", alt: "A weathered American flag above an industrial structure at dusk" },
       ],
     },
     {
@@ -158,6 +157,7 @@ const SITE = {
         { src: "assets/photography/zoltar.jpg", alt: "A fortune-teller machine with a glowing crystal ball in red neon light" },
         { src: "assets/photography/sunglasses-display.jpg", alt: "Rows of boxed sunglasses on a wooden pegboard" },
         { src: "assets/photography/french-flag.jpg", alt: "A French tricolor flying over a stone balustrade" },
+        { src: "assets/photography/industrial-flag.jpg", alt: "A weathered American flag above an industrial structure at dusk" },
       ],
     },
   ],
