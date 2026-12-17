@@ -86,9 +86,9 @@ const SITE = {
         { src: "assets/photography/arles-arches.jpg", alt: "Arches of the Arles amphitheatre in late golden light" },
         { src: "assets/photography/eiffel-street.jpg", alt: "The Eiffel Tower rising behind Parisian apartment buildings" },
         { src: "assets/photography/musee-dorsay.jpg", alt: "Mus\u00e9e d\u2019Orsay seen from the Seine under a dusk sky" },
-        { src: "assets/photography/vegas-eiffel.jpg", alt: "A lit Eiffel Tower replica rising between buildings at night" },
         { src: "assets/photography/venetian-canal.jpg", alt: "A canal, brick footbridge and gondola in a Venice-themed resort" },
         { src: "assets/photography/atlantis-lagoon.jpg", alt: "Pink resort towers behind a teal lagoon under a stormy sky" },
+        { src: "assets/photography/louvre-gallery.jpg", alt: "Arched skylights and gilded cornices in a museum gallery" },
       ],
     },
     {
@@ -98,12 +98,13 @@ const SITE = {
         { src: "assets/photography/san-sebastian-church.jpg", alt: "A baroque church facade framed by a narrow street in San Sebasti\u00e1n" },
         { src: "assets/photography/san-sebastian-street.jpg", alt: "A narrow old-town street with balconies and an arched passage" },
         { src: "assets/photography/hard-rock-guitar.jpg", alt: "A giant guitar mounted on a glass-fronted building above a neon-lit entrance" },
+        { src: "assets/photography/vegas-eiffel.jpg", alt: "A lit Eiffel Tower replica rising between buildings at night" },
+        { src: "assets/photography/vegas-liberty.jpg", alt: "A Statue of Liberty replica beside a flagpole against a deep blue sky" },
       ],
     },
     {
       title: "Interiors",
       photos: [
-        { src: "assets/photography/louvre-gallery.jpg", alt: "Arched skylights and gilded cornices in a museum gallery" },
         { src: "assets/photography/louvre-staircase.jpg", alt: "A glass-railed spiral staircase beneath a diamond-pattern skylight" },
         { src: "assets/photography/airport-lounge.jpg", alt: "A row of leather stools beneath an arched wooden ceiling in an airport" },
         { src: "assets/photography/hotel-atrium.jpg", alt: "A hotel atrium with curved balconies and a pool" },
@@ -111,6 +112,7 @@ const SITE = {
         { src: "assets/photography/versailles.jpg", alt: "A stairwell beside a reflective metal wall with warm light" },
         { src: "assets/photography/restaurant-chandelier.jpg", alt: "A beaded chandelier and a glowing lantern in a dim restaurant" },
         { src: "assets/photography/tao-buddha.jpg", alt: "A seated Buddha statue lit below hanging lanterns and a calligraphy-covered ceiling" },
+        { src: "assets/photography/gilded-ceiling-corner.jpg", alt: "Winged figures, gilded plasterwork and a skylight in the corner of a museum ceiling" },
       ],
     },
     {
@@ -120,7 +122,6 @@ const SITE = {
         { src: "assets/photography/louvre-bust.jpg", alt: "A marble bust beside tall marble columns with gilded bases" },
         { src: "assets/photography/sphinx-tanis.jpg", alt: "A granite sphinx on a pedestal between stone columns" },
         { src: "assets/photography/glass-garden.jpg", alt: "Red and orange blown-glass sculptures climbing a glasshouse roof" },
-        { src: "assets/photography/vegas-liberty.jpg", alt: "A Statue of Liberty replica beside a flagpole against a deep blue sky" },
       ],
     },
     {
@@ -160,7 +161,6 @@ const SITE = {
         { src: "assets/photography/bag-detail.jpg", alt: "Colorful patterned fanny packs hanging on a rack" },
         { src: "assets/photography/matcha-boba.jpg", alt: "A matcha boba drink beside a small ceramic vase" },
         { src: "assets/photography/potluck-table.jpg", alt: "A plate of fries, strawberries and mousse on a table set outdoors" },
-        { src: "assets/photography/gilded-ceiling-corner.jpg", alt: "Winged figures, gilded plasterwork and a skylight in the corner of a museum ceiling" },
         { src: "assets/photography/zoltar.jpg", alt: "A fortune-teller machine with a glowing crystal ball in red neon light" },
         { src: "assets/photography/sunglasses-display.jpg", alt: "Rows of boxed sunglasses on a wooden pegboard" },
       ],
