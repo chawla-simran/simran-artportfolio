@@ -8,11 +8,11 @@ The look is meant to be clean, minimal and a little cinematic: deep navy, warm b
 
 | Tab | What's in it |
 | --- | --- |
-| **Home** | Name, an optional "about" blurb and photo, and a Featured Work strip (one film plus four photos) |
+| **Home** | Name, an  "about" blurb, and a Featured Work strip |
 | **Films** | Split into *Student Filmmakers Association* work (with role and description) and *Personal* work. Click a film to watch it in a pop-up player |
-| **Scripts** | Downloadable PDFs, each with a thumbnail, title and description |
-| **Photography** | Photos grouped under category headings (Architecture, Interiors, Sculpture, and so on) |
-| **Gallery** | A free-form image gallery |
+| **Scripts** | Downloadable PDFs, each with a thumbnail (to be added), title, and description |
+| **Photography** | Photos grouped under category headings (Architecture, Interiors, Sculpture, etc) |
+| **Gallery** | A free-form image gallery of sketches |
 
 ## How it works
 
@@ -86,7 +86,7 @@ python3 -m http.server 8000
 
 ## Deployment
 
-It's a plain static site, so it can be hosted anywhere that serves files (Cloudflare Pages, GitHub Pages, Netlify, and so on). No build command is needed, and the output directory is the repository root.
+It's a plain static site, so it can be hosted anywhere that serves files (Cloudflare Pages, GitHub Pages, Netlify, and so on). No build command is needed, and the output directory is the repository root. To be done soon!
 
 ## Rights
 
